@@ -3,27 +3,24 @@ html, body{
   font-family:'Times New Roman', Times, serif;
   margin:0 auto;
 }
-a{
-  text-decoration:none;
-  color:blue;
-
-  .container{
+nav {
   display: flex;
-}
+  justify-content: center;
+  align-items: center;
+  width: 100%;
 
-.column{
-  flex-direction: column;
-}
+  nav{
+    text-align: center;
+    padding: 10px 16px;
+    transition: 0.5s;
+  }
+
 
 .center{
+  display: flex;
   justify-content: center;
   align-items: center;
   background-color: beige ;
 }
 
-nav a{ 
-  flex:1;
-  text-align:center;
-  padding:10px;
-  transition:0.5s
-}
+
