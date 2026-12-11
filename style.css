@@ -49,4 +49,7 @@ nav {
   background-color: rgb(240, 188, 128) ;
 }
 
-
+.div{
+  justify-content: center;
+  align-items: center;
+}
